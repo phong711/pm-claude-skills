@@ -1,12 +1,12 @@
 {
-  "week": 2956,
-  "skill": "code-review-checklist",
-  "title": "Code Review Checklist",
-  "summary": "Generate a tailored code review checklist for any pull request based on the language, type of change, and risk level.",
-  "link": "https://mohitagw15856.github.io/pm-claude-skills/index.html?skill=code-review-checklist",
-  "generatedAt": "2026-08-31T16:32:19.026Z",
+  "week": 2970,
+  "skill": "feature-prioritisation",
+  "title": "Feature Prioritisation",
+  "summary": "Apply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.",
+  "link": "https://mohitagw15856.github.io/pm-claude-skills/index.html?skill=feature-prioritisation",
+  "generatedAt": "2026-12-07T22:42:23.489Z",
   "posts": {
-    "x": "🛠️ Skill of the week: Code Review Checklist\n\nGenerate a tailored code review checklist for any pull request based on the language, type of change, and risk level.\n\nRun it free in your browser (no install) 👇\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=code-review-checklist\n\n#ClaudeAI #AItools #ProductManagement",
-    "linkedin": "🛠️ Skill of the week: Code Review Checklist\n\nGenerate a tailored code review checklist for any pull request based on the language, type of change, and risk level.\n\nIt's one of 174 open-source AI skills that make Claude, ChatGPT, and Gemini produce real professional work. Try this one free in the browser — no install:\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=code-review-checklist\n\n⭐ https://github.com/mohitagw15856/pm-claude-skills"
+    "x": "🛠️ Skill of the week: Feature Prioritisation\n\nApply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.\n\nRun it free in your browser (no install) 👇\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=feature-prioritisation\n\n#ClaudeAI #AItools #ProductManagement",
+    "linkedin": "🛠️ Skill of the week: Feature Prioritisation\n\nApply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.\n\nIt's one of 174 open-source AI skills that make Claude, ChatGPT, and Gemini produce real professional work. Try this one free in the browser — no install:\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=feature-prioritisation\n\n⭐ https://github.com/mohitagw15856/pm-claude-skills"
   }
 }
