@@ -1,4 +1,4 @@
-# Staleness board — 2026-12-07
+# Staleness board — 2026-12-15
 
 1157 live skills · 0 carry a `verified:` date · 1157 untouched for over 90 days (58 of them Production-tier).
 
@@ -28,20 +28,20 @@
 | `the-ruthless-editor` | stable | — | — | Infinity |
 | `the-school-appeal` | stable | — | — | Infinity |
 | `the-union-table` | stable | — | — | Infinity |
-| `360-feedback-template` | stable | 2026-06-08 | — | 182 |
-| `account-plan` | stable | 2026-06-08 | — | 182 |
-| `ai-ethics-review` | stable | 2026-06-08 | — | 182 |
-| `ai-product-canvas` | stable | 2026-06-08 | — | 182 |
-| `ambiguity-resolver` | stable | 2026-06-08 | — | 182 |
-| `api-versioning-strategy` | stable | 2026-06-08 | — | 182 |
-| `budget-variance-analysis` | stable | 2026-06-08 | — | 182 |
-| `capacity-planning` | stable | 2026-06-08 | — | 182 |
-| `change-management-plan` | stable | 2026-06-08 | — | 182 |
-| `chart-data-extractor` | stable | 2026-06-08 | — | 182 |
-| `cicd-playbook` | stable | 2026-06-08 | — | 182 |
-| `claude-superpowers` | stable | 2026-06-08 | — | 182 |
-| `clinical-case-summary` | stable | 2026-06-08 | — | 182 |
-| `community-management-playbook` | stable | 2026-06-08 | — | 182 |
-| `compliance-checklist` | stable | 2026-06-08 | — | 182 |
+| `360-feedback-template` | stable | 2026-06-08 | — | 190 |
+| `account-plan` | stable | 2026-06-08 | — | 190 |
+| `ai-ethics-review` | stable | 2026-06-08 | — | 190 |
+| `ai-product-canvas` | stable | 2026-06-08 | — | 190 |
+| `ambiguity-resolver` | stable | 2026-06-08 | — | 190 |
+| `api-versioning-strategy` | stable | 2026-06-08 | — | 190 |
+| `budget-variance-analysis` | stable | 2026-06-08 | — | 190 |
+| `capacity-planning` | stable | 2026-06-08 | — | 190 |
+| `change-management-plan` | stable | 2026-06-08 | — | 190 |
+| `chart-data-extractor` | stable | 2026-06-08 | — | 190 |
+| `cicd-playbook` | stable | 2026-06-08 | — | 190 |
+| `claude-superpowers` | stable | 2026-06-08 | — | 190 |
+| `clinical-case-summary` | stable | 2026-06-08 | — | 190 |
+| `community-management-playbook` | stable | 2026-06-08 | — | 190 |
+| `compliance-checklist` | stable | 2026-06-08 | — | 190 |
 
 To mark a skill verified, run it against a current model, confirm the output passes its own Quality Checks, and add `verified: YYYY-MM-DD` to its frontmatter.
