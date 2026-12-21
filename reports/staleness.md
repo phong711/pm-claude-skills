@@ -1,4 +1,4 @@
-# Staleness board — 2026-12-15
+# Staleness board — 2026-12-21
 
 1157 live skills · 0 carry a `verified:` date · 1157 untouched for over 90 days (58 of them Production-tier).
 
@@ -6,8 +6,8 @@
 |---|---|
 | ≤ 30 days | 0 |
 | 31–90 days | 0 |
-| 91–180 days | 1046 |
-| > 180 days | 111 |
+| 91–180 days | 1023 |
+| > 180 days | 134 |
 
 ## Oldest 30 — review these first
 
@@ -28,20 +28,20 @@
 | `the-ruthless-editor` | stable | — | — | Infinity |
 | `the-school-appeal` | stable | — | — | Infinity |
 | `the-union-table` | stable | — | — | Infinity |
-| `360-feedback-template` | stable | 2026-06-08 | — | 190 |
-| `account-plan` | stable | 2026-06-08 | — | 190 |
-| `ai-ethics-review` | stable | 2026-06-08 | — | 190 |
-| `ai-product-canvas` | stable | 2026-06-08 | — | 190 |
-| `ambiguity-resolver` | stable | 2026-06-08 | — | 190 |
-| `api-versioning-strategy` | stable | 2026-06-08 | — | 190 |
-| `budget-variance-analysis` | stable | 2026-06-08 | — | 190 |
-| `capacity-planning` | stable | 2026-06-08 | — | 190 |
-| `change-management-plan` | stable | 2026-06-08 | — | 190 |
-| `chart-data-extractor` | stable | 2026-06-08 | — | 190 |
-| `cicd-playbook` | stable | 2026-06-08 | — | 190 |
-| `claude-superpowers` | stable | 2026-06-08 | — | 190 |
-| `clinical-case-summary` | stable | 2026-06-08 | — | 190 |
-| `community-management-playbook` | stable | 2026-06-08 | — | 190 |
-| `compliance-checklist` | stable | 2026-06-08 | — | 190 |
+| `360-feedback-template` | stable | 2026-06-08 | — | 196 |
+| `account-plan` | stable | 2026-06-08 | — | 196 |
+| `ai-ethics-review` | stable | 2026-06-08 | — | 196 |
+| `ai-product-canvas` | stable | 2026-06-08 | — | 196 |
+| `ambiguity-resolver` | stable | 2026-06-08 | — | 196 |
+| `api-versioning-strategy` | stable | 2026-06-08 | — | 196 |
+| `budget-variance-analysis` | stable | 2026-06-08 | — | 196 |
+| `capacity-planning` | stable | 2026-06-08 | — | 196 |
+| `change-management-plan` | stable | 2026-06-08 | — | 196 |
+| `chart-data-extractor` | stable | 2026-06-08 | — | 196 |
+| `cicd-playbook` | stable | 2026-06-08 | — | 196 |
+| `claude-superpowers` | stable | 2026-06-08 | — | 196 |
+| `clinical-case-summary` | stable | 2026-06-08 | — | 196 |
+| `community-management-playbook` | stable | 2026-06-08 | — | 196 |
+| `compliance-checklist` | stable | 2026-06-08 | — | 196 |
 
 To mark a skill verified, run it against a current model, confirm the output passes its own Quality Checks, and add `verified: YYYY-MM-DD` to its frontmatter.
